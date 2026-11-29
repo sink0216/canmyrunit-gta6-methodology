@@ -1,0 +1,105 @@
+component,checker_model,passmark_metric,passmark_row,passmark_source_url,snapshot_date,board_vram_gb,vram_source_url
+CPU,AMD Ryzen 5 3600,CPU Mark,AMD Ryzen 5 3600,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 5 4500,CPU Mark,AMD Ryzen 5 4500,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 5 5500,CPU Mark,AMD Ryzen 5 5500,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 5 5600,CPU Mark,AMD Ryzen 5 5600,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 5 5600X,CPU Mark,AMD Ryzen 5 5600X,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 5 7500F,CPU Mark,AMD Ryzen 5 7500F,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 5 7600,CPU Mark,AMD Ryzen 5 7600,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 5 7600X,CPU Mark,AMD Ryzen 5 7600X,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 5 8400F,CPU Mark,AMD Ryzen 5 8400F,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 5 9600X,CPU Mark,AMD Ryzen 5 9600X,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 7 3700X,CPU Mark,AMD Ryzen 7 3700X,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 7 5700X,CPU Mark,AMD Ryzen 7 5700X,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 7 5700X3D,CPU Mark,AMD Ryzen 7 5700X3D,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 7 5800X,CPU Mark,AMD Ryzen 7 5800X,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 7 5800X3D,CPU Mark,AMD Ryzen 7 5800X3D,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 7 7700,CPU Mark,AMD Ryzen 7 7700,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 7 7700X,CPU Mark,AMD Ryzen 7 7700X,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 7 7800X3D,CPU Mark,AMD Ryzen 7 7800X3D,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 7 8700F,CPU Mark,AMD Ryzen 7 8700F,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 7 9700X,CPU Mark,AMD Ryzen 7 9700X,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 7 9800X3D,CPU Mark,AMD Ryzen 7 9800X3D,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 9 5900X,CPU Mark,AMD Ryzen 9 5900X,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 9 5950X,CPU Mark,AMD Ryzen 9 5950X,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 9 7900X,CPU Mark,AMD Ryzen 9 7900X,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 9 7950X,CPU Mark,AMD Ryzen 9 7950X,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 9 9900X,CPU Mark,AMD Ryzen 9 9900X,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,AMD Ryzen 9 9950X,CPU Mark,AMD Ryzen 9 9950X,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,Intel Core i3-12100F,CPU Mark,Intel Core i3-12100F,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,Intel Core i5-10400F,CPU Mark,Intel Core i5-10400F @ 2.90GHz,https://www.cpubenchmark.net/mid_range_cpus.html,2026-11-28,,
+CPU,Intel Core i5-11400F,CPU Mark,Intel Core i5-11400F @ 2.60GHz,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,Intel Core i5-12400,CPU Mark,Intel Core i5-12400,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,Intel Core i5-12400F,CPU Mark,Intel Core i5-12400F,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,Intel Core i5-12600K,CPU Mark,Intel Core i5-12600K,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,Intel Core i5-12600KF,CPU Mark,Intel Core i5-12600KF,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,Intel Core i5-13400F,CPU Mark,Intel Core i5-13400F,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,Intel Core i5-13600K,CPU Mark,Intel Core i5-13600K,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,Intel Core i5-14400F,CPU Mark,Intel Core i5-14400F,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,Intel Core i5-14600K,CPU Mark,Intel Core i5-14600K,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,Intel Core i7-10700K,CPU Mark,Intel Core i7-10700K @ 3.80GHz,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,Intel Core i7-11700K,CPU Mark,Intel Core i7-11700K @ 3.60GHz,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,Intel Core i7-12700K,CPU Mark,Intel Core i7-12700K,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,Intel Core i7-13700K,CPU Mark,Intel Core i7-13700K,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,Intel Core i7-14700K,CPU Mark,Intel Core i7-14700K,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,Intel Core i7-9700K,CPU Mark,Intel Core i7-9700K @ 3.60GHz,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,Intel Core i9-12900K,CPU Mark,Intel Core i9-12900K,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,Intel Core i9-13900K,CPU Mark,Intel Core i9-13900K,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,Intel Core i9-14900K,CPU Mark,Intel Core i9-14900K,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,Intel Core Ultra 5 245K,CPU Mark,Intel Core Ultra 5 245K,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,Intel Core Ultra 7 265K,CPU Mark,Intel Core Ultra 7 265K,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+CPU,Intel Core Ultra 9 285K,CPU Mark,Intel Core Ultra 9 285K,https://www.cpubenchmark.net/high_end_cpus.html,2026-11-28,,
+GPU,GeForce GTX 1060 6GB,G3D Mark,GeForce GTX 1060,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,6,https://www.nvidia.com/en-us/geforce/products/10series/geforce-gtx-1060/
+GPU,GeForce GTX 1080 Ti,G3D Mark,GeForce GTX 1080 Ti,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,11,https://www.nvidia.com/en-us/geforce/products/10series/geforce-gtx-1080-ti/
+GPU,GeForce GTX 1660 SUPER,G3D Mark,GeForce GTX 1660 SUPER,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,6,https://www.nvidia.com/en-us/geforce/graphics-cards/gtx-1660-super/
+GPU,GeForce RTX 2060,G3D Mark,GeForce RTX 2060,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,6,https://www.nvidia.com/en-us/geforce/20-series/
+GPU,GeForce RTX 2070 SUPER,G3D Mark,GeForce RTX 2070 SUPER,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,8,https://www.nvidia.com/en-us/geforce/20-series/
+GPU,GeForce RTX 2080 Ti,G3D Mark,GeForce RTX 2080 Ti,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,11,https://www.nvidia.com/en-us/geforce/20-series/
+GPU,GeForce RTX 3050 6GB,G3D Mark,GeForce RTX 3050 6GB,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,6,https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/
+GPU,GeForce RTX 3050 8GB,G3D Mark,GeForce RTX 3050 8GB,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,8,https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/
+GPU,GeForce RTX 3060 12GB,G3D Mark,GeForce RTX 3060 12GB,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,12,https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/
+GPU,GeForce RTX 3060 8GB,G3D Mark,GeForce RTX 3060 8GB,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,8,https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/
+GPU,GeForce RTX 3060 Ti,G3D Mark,GeForce RTX 3060 Ti,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,8,https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/
+GPU,GeForce RTX 3070,G3D Mark,GeForce RTX 3070,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,8,https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/
+GPU,GeForce RTX 3070 Ti,G3D Mark,GeForce RTX 3070 Ti,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,8,https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/
+GPU,GeForce RTX 3080 10GB,G3D Mark,GeForce RTX 3080,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,10,https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3080/
+GPU,GeForce RTX 3080 12GB,G3D Mark,GeForce RTX 3080 12GB,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,12,https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/
+GPU,GeForce RTX 3080 Ti,G3D Mark,GeForce RTX 3080 Ti,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,12,https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/
+GPU,GeForce RTX 3090,G3D Mark,GeForce RTX 3090,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,24,https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/
+GPU,GeForce RTX 3090 Ti,G3D Mark,GeForce RTX 3090 Ti,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,24,https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/
+GPU,GeForce RTX 4060,G3D Mark,GeForce RTX 4060,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,8,https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/
+GPU,GeForce RTX 4060 Ti 16GB,G3D Mark,GeForce RTX 4060 Ti 16GB,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,16,https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/
+GPU,GeForce RTX 4060 Ti 8GB,G3D Mark,GeForce RTX 4060 Ti,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,8,https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/
+GPU,GeForce RTX 4070,G3D Mark,GeForce RTX 4070,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,12,https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/
+GPU,GeForce RTX 4070 SUPER,G3D Mark,GeForce RTX 4070 SUPER,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,12,https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/
+GPU,GeForce RTX 4070 Ti,G3D Mark,GeForce RTX 4070 Ti,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,12,https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/
+GPU,GeForce RTX 4070 Ti SUPER,G3D Mark,GeForce RTX 4070 Ti SUPER,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,16,https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/
+GPU,GeForce RTX 4080,G3D Mark,GeForce RTX 4080,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,16,https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/
+GPU,GeForce RTX 4080 SUPER,G3D Mark,GeForce RTX 4080 SUPER,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,16,https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/
+GPU,GeForce RTX 4090,G3D Mark,GeForce RTX 4090,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,24,https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/
+GPU,GeForce RTX 5060,G3D Mark,GeForce RTX 5060,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,8,https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/
+GPU,GeForce RTX 5060 Ti 16GB,G3D Mark,GeForce RTX 5060 Ti 16GB,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,16,https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/
+GPU,GeForce RTX 5060 Ti 8GB,G3D Mark,GeForce RTX 5060 Ti 8GB,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,8,https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/
+GPU,GeForce RTX 5070,G3D Mark,GeForce RTX 5070,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,12,https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/
+GPU,GeForce RTX 5070 Ti,G3D Mark,GeForce RTX 5070 Ti,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,16,https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/
+GPU,GeForce RTX 5080,G3D Mark,GeForce RTX 5080,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,16,https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/
+GPU,GeForce RTX 5090,G3D Mark,GeForce RTX 5090,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,32,https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/
+GPU,Intel Arc A770 16GB,G3D Mark,Intel Arc A770,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,16,https://www.intel.com/content/www/us/en/products/sku/229151/intel-arc-a770-graphics-16gb/specifications.html
+GPU,Intel Arc B570,G3D Mark,Intel Arc B570,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,10,https://www.intel.com/content/www/us/en/products/docs/discrete-gpus/arc/desktop/b-series/overview.html
+GPU,Intel Arc B580,G3D Mark,Intel Arc B580,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,12,https://www.intel.com/content/www/us/en/products/docs/discrete-gpus/arc/desktop/b-series/overview.html
+GPU,Radeon RX 5700 XT,G3D Mark,Radeon RX 5700 XT,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,8,https://www.amd.com/en/support/downloads/drivers.html/graphics/radeon-rx/radeon-rx-5000-series/amd-radeon-rx-5700-xt.html
+GPU,Radeon RX 6600,G3D Mark,Radeon RX 6600,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,8,https://www.amd.com/en/products/graphics/gaming/vram.html
+GPU,Radeon RX 6650 XT,G3D Mark,Radeon RX 6650 XT,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,8,https://www.amd.com/en/products/graphics/gaming/vram.html
+GPU,Radeon RX 6700,G3D Mark,Radeon RX 6700,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,10,https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6700.html
+GPU,Radeon RX 6700 XT,G3D Mark,Radeon RX 6700 XT,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,12,https://rocm.docs.amd.com/en/docs-7.2.3/reference/gpu-arch-specs.html
+GPU,Radeon RX 6750 XT,G3D Mark,Radeon RX 6750 XT,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,12,https://www.amd.com/en/products/graphics/gaming/vram.html
+GPU,Radeon RX 6800 XT,G3D Mark,Radeon RX 6800 XT,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,16,https://www.amd.com/en/products/graphics/gaming/vram.html
+GPU,Radeon RX 7600,G3D Mark,Radeon RX 7600,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,8,https://www.amd.com/en/products/graphics/gaming/vram.html
+GPU,Radeon RX 7600 XT,G3D Mark,Radeon RX 7600 XT,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,16,https://www.amd.com/en/products/graphics/gaming/vram.html
+GPU,Radeon RX 7700 XT,G3D Mark,Radeon RX 7700 XT,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,12,https://www.amd.com/en/products/graphics/gaming/vram.html
+GPU,Radeon RX 7800 XT,G3D Mark,Radeon RX 7800 XT,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,16,https://www.amd.com/en/products/graphics/gaming/vram.html
+GPU,Radeon RX 7900 XT,G3D Mark,Radeon RX 7900 XT,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,20,https://www.amd.com/en/products/graphics/gaming/vram.html
+GPU,Radeon RX 7900 XTX,G3D Mark,Radeon RX 7900 XTX,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,24,https://www.amd.com/en/products/graphics/gaming/vram.html
+GPU,Radeon RX 9060 XT 16GB,G3D Mark,Radeon RX 9060 XT 16GB,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,16,https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9060xt.html
+GPU,Radeon RX 9070,G3D Mark,Radeon RX 9070,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,16,https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070.html
+GPU,Radeon RX 9070 XT,G3D Mark,Radeon RX 9070 XT,https://www.videocardbenchmark.net/high_end_gpus.html,2026-11-28,16,https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070xt.html
