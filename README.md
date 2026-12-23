@@ -74,4 +74,38 @@ PassMark's data terms restrict republication of score collections, including sco
 
 The estimate is useful for comparing how the same assumptions treat two builds or presets. CPU Mark is a general aggregate and does not model game-thread behavior, cache sensitivity, drivers, streaming or CPU/GPU frame-time overlap. A VRAM shortage can appear as texture fallback or spikes in frame times in a real game. The numerical penalty approximates none of those individually. The displayed FPS range and status labels are properties of the heuristic. Validate hardware decisions against Rockstar's PC requirements and independent game benchmarks when they become available. [Microsoft's video-memory budget documentation](https://learn.microsoft.com/en-us/windows/win32/api/dxgi1_4/ns-dxgi1_4-dxgi_query_video_memory_info)
 
-Try the same assumptions with a build in the [GTA 6 PC checker](https://canmyrunit.com/gta-6-pc-checker).
+Try the same assumptions with a build in the [GTA 6 PC checker](https://canmyrunit.com/).
+
+## Steam Deck (LCD & OLED) and shared memory
+
+The desktop estimator intentionally omits Valve's Steam Deck APU. Both the Steam Deck LCD and Steam Deck OLED share 16 GB of LPDDR5 memory across CPU and GPU within a 4–15 W APU envelope (4 Zen 2 cores, 8 RDNA 2 compute units), whereas the desktop reference separates 16 GB system RAM from 10 GB dedicated GDDR6 VRAM on a 175 W board.
+
+Detailed hardware tables, OLED vs LCD notes, and release/port status:
+- English: [GTA 6 on Steam Deck](https://canmyrunit.com/gta-6-steam-deck)
+- Português (Brasil): [GTA 6 roda no Steam Deck?](https://canmyrunit.com/pt-br/gta-6-steam-deck)
+- Español: [¿GTA 6 corre en Steam Deck?](https://canmyrunit.com/es/gta-6-steam-deck)
+- 简体中文: [Steam Deck 能玩 GTA 6 吗？](https://canmyrunit.com/zh/gta-6-steam-deck)
+
+## Free embeddable GTA 6 PC checker widget
+
+Gaming blogs, hardware guides, and community wikis can embed the browser-based GTA 6 1440p High FPS estimator directly—no account, no ads, no third-party tracking scripts, and hosted updates maintained automatically:
+
+```html
+<iframe src="https://canmyrunit.com/embed/gta-6" title="GTA 6 PC Checker" width="100%" height="360" loading="lazy" sandbox="allow-scripts allow-popups" referrerpolicy="no-referrer" style="max-width:640px;border:0;display:block;"></iframe>
+<p style="margin:6px 0 0;font:12px/1.4 system-ui,sans-serif;color:#646a75;">Powered by <a href="https://canmyrunit.com/" style="color:inherit;text-decoration:underline;">CanMyRunIt.com</a></p>
+```
+
+Append `?theme=dark` to the `src` URL for dark-mode pages (`https://canmyrunit.com/embed/gta-6?theme=dark`).
+
+## Live pages & multi-game checker
+
+| Page | Purpose |
+|---|---|
+| [Can My PC Run GTA 6?](https://canmyrunit.com/) | Interactive local GPU / CPU / RAM estimator (1080p, 1440p, 4K, RT, upscaling) |
+| [GTA 6 PC Requirements](https://canmyrunit.com/gta-6-system-requirements) | Reference desktop breakdown, VRAM impact, and hardware source tables |
+| [GTA 6 on Steam Deck](https://canmyrunit.com/gta-6-steam-deck) | LCD vs OLED hardware comparison, release window, and port status |
+| [Is GTA 6 on PC?](https://canmyrunit.com/is-gta-6-on-pc) | Official Rockstar platform tracker and reported PC window notes |
+| [Can I Run This Game?](https://canmyrunit.com/can-i-run-it) | Compare your desktop specs against official minimum & recommended specs for 12 PC games |
+| [Meu PC roda GTA 6? (PT-BR)](https://canmyrunit.com/pt-br) | Brazilian Portuguese checker & guides |
+| [¿Mi PC corre GTA 6? (ES)](https://canmyrunit.com/es) | Spanish checker & guides |
+| [我的电脑能玩 GTA 6 吗？ (ZH)](https://canmyrunit.com/zh) | Simplified Chinese checker & guides |
